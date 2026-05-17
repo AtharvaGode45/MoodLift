@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glow ring around the splash flower logo (purple ambient glow) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:startColor="#6622AA"
+        android:centerColor="#44119966"
+        android:endColor="#00000000"
+        android:type="radial"
+        android:gradientRadius="80dp" />
+</shape>

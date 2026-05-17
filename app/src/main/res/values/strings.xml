@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MoodLift</string>
+    <string name="tagline">Your daily dose of positivity</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">How are you feeling today?</string>
+    <string name="home_subtitle">Pick what resonates most right now.</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_sad">Sad</string>
+    <string name="mood_anxious">Anxious</string>
+    <string name="mood_angry">Angry</string>
+
+    <!-- Affirmation Screen -->
+    <string name="feeling_label">FEELING</string>
+    <string name="btn_new_affirmation">✨  New Affirmation</string>
+    <string name="btn_back_moods">← Back to Moods</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About MoodLift</string>
+    <string name="about_description">MoodLift is a tiny companion designed to meet you where you are. Choose a mood, receive a gentle affirmation, and carry a little light into your day.</string>
+    <string name="created_by_label">CREATED BY</string>
+    <string name="creator_name">Atharva</string>
+    <string name="quote_icon_desc">Quote icon</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_about">About</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AndroidManifest.xml
+    Registers all four Activities. SplashActivity is the launcher (entry point).
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.moodlift">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MoodLift">
+
+        <!-- ── SPLASH SCREEN ── launcher / entry point ── -->
+        <activity
+            android:name=".SplashActivity"
+            android:theme="@style/Theme.MoodLift.Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ── HOME SCREEN ── mood selection ── -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- ── AFFIRMATION SCREEN ── shown after mood is picked ── -->
+        <activity
+            android:name=".AffirmationActivity"
+            android:exported="false" />
+
+        <!-- ── ABOUT SCREEN ── app info page ── -->
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

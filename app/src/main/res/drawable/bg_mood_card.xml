@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rounded rectangle for mood cards in the grid -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#F5A623" /> <!-- overridden per card via tint -->
+    <corners android:radius="20dp" />
+</shape>

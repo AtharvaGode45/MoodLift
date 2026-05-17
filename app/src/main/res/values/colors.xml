@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== MoodLift Color Palette ===== -->
+
+    <!-- Background Colors -->
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="bg_card">#1A1A2E</color>
+    <color name="bg_card_quote">#2D1B4E</color>
+
+    <!-- Brand / Gradient Colors -->
+    <color name="brand_pink">#E83E8C</color>
+    <color name="brand_purple">#9B59B6</color>
+    <color name="gradient_start">#E83E8C</color>
+    <color name="gradient_end">#8B2FC9</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAACC</color>
+    <color name="text_label">#888899</color>
+    <color name="text_quote">#FFCC44</color>
+
+    <!-- Mood Card Colors -->
+    <color name="mood_happy">#F5A623</color>
+    <color name="mood_sad">#4A90D9</color>
+    <color name="mood_anxious">#9B59B6</color>
+    <color name="mood_angry">#E74C3C</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_bg">#1C1C2E</color>
+    <color name="nav_selected">#FFFFFF</color>
+    <color name="nav_unselected">#666688</color>
+
+    <!-- Material required -->
+    <color name="colorPrimary">#8B2FC9</color>
+    <color name="colorPrimaryDark">#0D0D1A</color>
+    <color name="colorAccent">#E83E8C</color>
+    <color name="colorPrimaryVariant">#6A1FA0</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#E83E8C</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSurface">#1A1A2E</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorBackground">#0D0D1A</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorError">#CF6679</color>
+    <color name="colorOnError">#000000</color>
+</resources>
